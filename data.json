@@ -1,0 +1,101 @@
+
+{
+  "facilities": [
+    {
+      "id": 1,
+      "name": "City Public School",
+      "category": "School",
+      "location": "Bhubaneswar",
+      "description": "Quality education for students.",
+      "icon": "🏫"
+    },
+    {
+      "id": 2,
+      "name": "Delhi Public School",
+      "category": "School",
+      "location": "Bhubaneswar",
+      "description": "Modern learning and education.",
+      "icon": "🎓"
+    },
+    {
+      "id": 3,
+      "name": "DAV Public School",
+      "category": "School",
+      "location": "Bhubaneswar",
+      "description": "School with academic facilities.",
+      "icon": "📚"
+    },
+    {
+      "id": 4,
+      "name": "Kendriya Vidyalaya",
+      "category": "School",
+      "location": "Bhubaneswar",
+      "description": "Central government school.",
+      "icon": "🏫"
+    },
+    {
+      "id": 5,
+      "name": "AIIMS Hospital",
+      "category": "Hospital",
+      "location": "Bhubaneswar",
+      "description": "Multi-speciality healthcare services.",
+      "icon": "🏥"
+    },
+    {
+      "id": 6,
+      "name": "Capital Hospital",
+      "category": "Hospital",
+      "location": "Bhubaneswar",
+      "description": "Public healthcare facility.",
+      "icon": "🚑"
+    },
+    {
+      "id": 7,
+      "name": "SUM Hospital",
+      "category": "Hospital",
+      "location": "Bhubaneswar",
+      "description": "Medical care and treatment.",
+      "icon": "🩺"
+    },
+    {
+      "id": 8,
+      "name": "KIMS Hospital",
+      "category": "Hospital",
+      "location": "Bhubaneswar",
+      "description": "Healthcare and emergency services.",
+      "icon": "🏥"
+    },
+    {
+      "id": 9,
+      "name": "Indira Gandhi Park",
+      "category": "Park",
+      "location": "Bhubaneswar",
+      "description": "Green space for relaxation.",
+      "icon": "🌳"
+    },
+    {
+      "id": 10,
+      "name": "Ekamra Kanan",
+      "category": "Park",
+      "location": "Bhubaneswar",
+      "description": "Botanical garden and nature area.",
+      "icon": "🌿"
+    },
+    {
+      "id": 11,
+      "name": "Biju Patnaik Park",
+      "category": "Park",
+      "location": "Bhubaneswar",
+      "description": "Outdoor recreation and walking.",
+      "icon": "🌲"
+    },
+    {
+      "id": 12,
+      "name": "Forest Park",
+      "category": "Park",
+      "location": "Bhubaneswar",
+      "description": "A peaceful green space.",
+      "icon": "🌴"
+    }
+  ]
+}

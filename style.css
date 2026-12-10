@@ -148,7 +148,7 @@ body {
 }
 
 .feedback textarea {
-    min-height: 110px;
+    min-height: 150px;
     resize: vertical;
 }
 
